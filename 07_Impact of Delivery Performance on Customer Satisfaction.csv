@@ -1,0 +1,4 @@
+"total_distinct_reviewed_orders","average_review_score","tota_dissatisfied_orders","total_highly_satisfied_orders","customer_dissatisfaction_percentage","high_satisfaction_percentage","delivery_category"
+6381,2.27,3983,1055,62.42,16.53,"Late Delivery"
+1280,4.03,159,648,12.42,50.63,"On-Time Delivery"
+88163,4.29,8130,55045,9.22,62.44,"Early Delivery"
